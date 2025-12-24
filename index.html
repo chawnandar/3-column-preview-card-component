@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | 3-column preview card component</title>
+    <!-- font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      :root {
+        --gold-500: hsl(31, 77%, 52%);
+        --cyan-800: hsl(184, 100%, 22%);
+        --green-950: hsl(179, 100%, 13%);
+        --white: hsla(0, 0%, 100%, 0.75);
+        --gray: hsl(0, 0%, 95%);
+      }
+      body {
+        background-color: var(--gray);
+        display: grid;
+        grid-template-columns: 1fr;
+        place-items: center;
+        min-height: 100vh;
+      }
+      .card {
+        display: grid;
+        grid-template-rows: 1fr 1fr 1fr;
+        aspect-ratio: 1/4;
+        border-radius: 1rem;
+        margin: 5rem 3rem;
+        font-family: "Lexend Deca", sans-serif;
+        overflow: hidden;
+      }
+      h1 {
+        font-family: "Big Shoulders";
+        font-weight: 500;
+        text-transform: uppercase;
+        line-height: 3;
+        color: var(--gray);
+      }
+      p {
+        font-weight: 300;
+        color: var(--white);
+        margin-bottom: 3rem;
+        line-height: 1.7;
+      }
+      .card-content-1 {
+        background-color: var(--gold-500);
+      }
+      .card-content-2 {
+        background-color: var(--cyan-800);
+      }
+      .card-content-3 {
+        background-color: var(--green-950);
+      }
+      .card-content-1,
+      .card-content-2,
+      .card-content-3 {
+        padding: 3rem;
+      }
+      a {
+        text-decoration: none;
+        background-color: var(--gray);
+        padding: 1rem 2rem;
+        border-radius: 2rem;
+      }
+      .card-content-1 a {
+        color: var(--gold-500);
+      }
+      .card-content-2 a {
+        color: var(--cyan-800);
+      }
+      .card-content-3 a {
+        color: var(--green-950);
+      }
+      a:hover{
+        border: 1px solid #ffffff;
+        background-color: transparent;
+        color: #ffffff;
+      }
+      @media (min-width: 1000px) {
+        body {
+          background-color: var(--gray);
+          display: grid;
+          grid-template-columns: 1fr;
+          place-items: center;
+          max-height: 100vh;
+        }
+        .card {
+          width: 65%;
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr;
+          grid-template-rows: 1fr;
+          aspect-ratio: 1/0.5;
+          
+          
+        }
+        h1{
+          font-size:2.5rem;
+        }
+       p {
+        margin-bottom: 4rem;
+        font-size: 1rem;
+      }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="card">
+      <div class="card-content-1">
+        <img src="images/icon-sedans.svg" alt="Sedans icon" />
+        <h1>Sedans</h1>
+        <p class="card-description">
+          Choose a sedan for its affordability and excellent fuel economy. Ideal
+          for cruising in the city or on your next road trip.
+        </p>
+        <a href="#" class="card-btn">Learn More</a>
+      </div>
+
+      <div class="card-content-2">
+        <img src="images/icon-suvs.svg" alt="Sedans icon" />
+        <h1>Suvs</h1>
+        <p class="card-description">
+          Take an SUV for its spacious interior, power, and versatility. Perfect
+          for your next family vacation and off-road adventures.
+        </p>
+        <a href="#" class="card-btn">Learn More</a>
+      </div>
+
+      <div class="card-content-3">
+        <img src="images/icon-luxury.svg" alt="Sedans icon" />
+        <h1>Luxury</h1>
+        <p class="card-description">
+          Cruise in the best car brands without the bloated prices. Enjoy
+          the enhanced comfort of a luxury rental and arrive in style.
+        </p>
+        <a href="#" class="card-btn">Learn More</a>
+      </div>
+    </article>
+  </body>
+</html>
